@@ -41,6 +41,10 @@ Falls can cause serious injuries, especially in environments where immediate pro
 - Manual reset switch
 - Safety-net mechanism
 
+## Circuit Diagram
+
+![Circuit Diagram](circuit-diagram.png)
+
 ## Results
 
 The prototype was tested in a controlled environment. During testing, the sensor detected movement, the servo activated the deployment mechanism, and the buzzer provided an alert.
