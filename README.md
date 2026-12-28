@@ -60,7 +60,7 @@ The prototype was tested in a controlled environment. During testing, the sensor
 
 ## Project Report
 
-The detailed project report is available in `Project_Report.pdf` (to be uploaded separately).
+[View Project Report (PDF)](Project_Report.pdf)
 
 ## Project Status
 
