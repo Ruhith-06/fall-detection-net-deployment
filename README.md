@@ -45,6 +45,12 @@ Falls can cause serious injuries, especially in environments where immediate pro
 
 ![Circuit Diagram](circuit-diagram.png)
 
+## Project Simulation
+
+The circuit was designed and simulated using Tinkercad.
+
+[View Tinkercad Simulation](https://www.tinkercad.com/things/euk2ss5zS4f-fall-detection-net-deploying)
+
 ## Results
 
 The prototype was tested in a controlled environment. During testing, the sensor detected movement, the servo activated the deployment mechanism, and the buzzer provided an alert.
